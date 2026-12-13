@@ -144,6 +144,7 @@ FullContact API - https://platform.fullcontact.com/developers/api-keys \
 Intelius - https://www.intelius.com/ \
 GoodHire - https://www.goodhire.com/ \
 Webmii - https://webmii.com \
+UserSearch - https://usersearch.com/ - Username, email and phone research with integrated premium data sources; full access requires an account and premium data is paid. \
 GrayHat Warfare - https://buckets.grayhatwarfare.com/ \
 ICANN Lookup - https://lookup.icann.org/en \
 cqcounter Whois - http://www.cqcounter.biz/whois/ \
