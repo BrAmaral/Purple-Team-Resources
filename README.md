@@ -36,7 +36,7 @@ Sucuri - https://sitecheck.sucuri.net/ \
 InQuest Labs - https://labs.inquest.net/iocdb \
 Threat Fox - https://threatfox.abuse.ch/browse/ \
 MalwareURL - https://www.malwareurl.com/listing-urls.php \
-ThreatMiner - https://www.threatminer.org/ \
+ThreatMiner `Currently Down` - https://www.threatminer.org/ \
 Pulsedive - https://pulsedive.com/ \
 WhereGoes - https://wheregoes.com/ \
 RedirectDetective - https://redirectdetective.com/ \
@@ -67,7 +67,7 @@ Malshare - https://malshare.com/ \
 YOMI - https://yomi.yoroi.company/upload \
 InQuest Labs - https://labs.inquest.net/dfi \
 Manalyzer - https://manalyzer.org/ \
-ThreatMiner - https://www.threatminer.org/ \
+ThreatMiner `Currently Down` - https://www.threatminer.org/ \
 Pulsedive - https://pulsedive.com/ \
 IObit - https://cloud.iobit.com/index.php \ (Currently down)
 Amnpardaz Sandbox - https://jevereg.amnpardaz.com/ \ (Currently down)
@@ -90,11 +90,12 @@ IntelX - https://intelx.io/tools?tab=general \ (Currently down)
 SANS Internet Storm Center - https://isc.sans.edu/ \
 SOCRadar Labs - https://socradar.io/labs \
 Threat Fox - https://threatfox.abuse.ch/browse/ \
-ThreatMiner - https://www.threatminer.org/ \
+ThreatMiner `Currently Down` - https://www.threatminer.org/ \
 Malware Baazar - https://bazaar.abuse.ch/browse/ \
 Virus Total - https://www.virustotal.com/gui/home/search \
 Shodan - https://www.shodan.io/ \
 Censys - https://censys.io/ipv4 \
+NetAPI Domain Datasets - https://netapi.com/datasets-all-domains/ \
 Any-run - https://any.run/malware-trends/ \
 Risk IQ Community - https://community.riskiq.com/home \ (currently down)
 Mandiant Threat Intelligence - https://www.mandiant.com/advantage/threat-intelligence/free-version \
