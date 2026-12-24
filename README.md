@@ -34,7 +34,6 @@ URLScan - https://urlscan.io/ \
 IP Quality Score - https://www.ipqualityscore.com/threat-feeds/malicious-url-scanner \
 Sucuri - https://sitecheck.sucuri.net/ \
 HackerMe - https://hackerme.ai/ \
-
 InQuest Labs - https://labs.inquest.net/iocdb \
 Threat Fox - https://threatfox.abuse.ch/browse/ \
 MalwareURL - https://www.malwareurl.com/listing-urls.php \
